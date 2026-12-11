@@ -42,7 +42,7 @@ int main() {
 
     cout << sum << '\n';
 
-    // Time Complexity = O(Q * 1)
+    // Time Complexity = O(Q + N * M)
     // Space Complexity = O(N * M)
   }
 
