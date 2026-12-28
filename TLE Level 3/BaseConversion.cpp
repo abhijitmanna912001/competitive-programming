@@ -17,8 +17,26 @@ string decimalToBase(long long n, int base) {
   reverse(res.begin(), res.end());
   return res;
 
-//   TC -> O(log base(n))
-//   SC -> O(log base(n))
+  //   TC -> O(log base(n))
+  //   SC -> O(log base(n))
+}
+
+long long baseToDecimal(string s, int base) {
+  long long res = 0;
+
+  for (char c : s) {
+    int val;
+    if (isdigit(c))
+      val = c - '0';
+    else
+      val = c - 'A' + 10;
+
+    res = res * base + val;
+  }
+  return res;
+
+  //   TC -> O(n)
+  //   SC -> O(1)
 }
 
 int main() {
